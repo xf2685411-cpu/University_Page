@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">河北高校校园主题配图</title>
+  <desc id="desc">现代校园、桥梁交通和京津冀城市天际线组成的高校插画。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dceef8"/>
+      <stop offset="0.55" stop-color="#f2f6f7"/>
+      <stop offset="1" stop-color="#d9e5eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <path d="M0 345c145-58 260-58 407 0s274 58 553 0v195H0z" fill="#d7e4e8"/>
+  <path d="M90 268h250v218H90z" fill="#f6f4ee"/>
+  <path d="M375 230h410v256H375z" fill="#eef5f7"/>
+  <path d="M340 486h510v23H340z" fill="#2d6f93"/>
+  <path d="M70 268h292l-40-48H116z" fill="#7fa6bb"/>
+  <path d="M360 230h443l-64-58H430z" fill="#6e9db5"/>
+  <g fill="#2d6f93">
+    <rect x="128" y="306" width="36" height="60"/>
+    <rect x="190" y="306" width="36" height="60"/>
+    <rect x="252" y="306" width="36" height="60"/>
+    <rect x="420" y="280" width="42" height="56"/>
+    <rect x="500" y="280" width="42" height="56"/>
+    <rect x="580" y="280" width="42" height="56"/>
+    <rect x="660" y="280" width="42" height="56"/>
+  </g>
+  <path d="M83 420c130-84 243-84 373 0s240 84 420 0" stroke="#1d4e68" stroke-width="20" fill="none"/>
+  <path d="M120 417h720" stroke="#f7f8f4" stroke-width="7"/>
+  <path d="M615 122h150v42H615zM653 78h78v42h-78z" fill="#fff" opacity=".7"/>
+  <circle cx="138" cy="130" r="42" fill="#efc662"/>
+</svg>

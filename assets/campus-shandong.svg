@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">山东高校校园主题配图</title>
+  <desc id="desc">海岸线、校园建筑、实验塔楼和海洋科研元素组成的高校插画。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9f1f3"/>
+      <stop offset="0.52" stop-color="#f7eee5"/>
+      <stop offset="1" stop-color="#d8e8ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <path d="M0 356c98-31 183-31 280 0s181 31 280 0 230-31 400 0v184H0z" fill="#9ac7cf"/>
+  <path d="M0 415c104-28 193-28 298 0s187 28 298 0 221-28 364 0v125H0z" fill="#4f9fb0"/>
+  <path d="M118 260h330v225H118z" fill="#f8f1e9"/>
+  <path d="M488 300h310v185H488z" fill="#edf5f4"/>
+  <path d="M96 485h730v24H96z" fill="#9d3d32"/>
+  <path d="M96 260h376l-52-56H148z" fill="#c45b48"/>
+  <path d="M475 300h344l-44-50H525z" fill="#d17861"/>
+  <g fill="#9d3d32">
+    <rect x="164" y="303" width="42" height="56"/>
+    <rect x="238" y="303" width="42" height="56"/>
+    <rect x="312" y="303" width="42" height="56"/>
+    <rect x="386" y="303" width="42" height="56"/>
+    <rect x="540" y="336" width="38" height="46"/>
+    <rect x="610" y="336" width="38" height="46"/>
+    <rect x="680" y="336" width="38" height="46"/>
+  </g>
+  <circle cx="748" cy="126" r="44" fill="#f0c15a"/>
+  <path d="M642 147c36-28 77-28 122 0s79 28 126 0" stroke="#fff" stroke-width="12" fill="none" opacity=".75"/>
+  <path d="M190 150h120l32 92H158z" fill="#ffffff" opacity=".64"/>
+  <path d="M218 150v-55M252 150V82M286 150V105" stroke="#9d3d32" stroke-width="10"/>
+</svg>

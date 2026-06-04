@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山河四省高校</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="山河四省高校首页">
+      <span class="brand-mark">山</span>
+      <span>山河四省高校</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#provinces">四省概览</a>
+      <a href="#universities">高校矩阵</a>
+      <a href="#pathways">升学通道</a>
+      <a href="#news">资讯</a>
+    </nav>
+    <a class="header-action" href="#universities">探索高校</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="山河四省高校首页主视觉">
+      <img class="hero-image" src="assets/shanhe-hero.png" alt="山河四省山川、黄河平原与现代大学校园融合的首页主视觉">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Shanhe Universities</p>
+        <h1>在山河之间，遇见四省高校的辽阔未来</h1>
+        <p class="hero-copy">聚合山西、河北、山东、河南高校资源，以区域特色、学科优势和城市机会为线索，帮助学生快速建立升学判断。</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#universities">查看高校</a>
+          <a class="secondary-btn" href="#provinces">了解四省</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="高校概览数据">
+        <div>
+          <strong>4</strong>
+          <span>省份联动</span>
+        </div>
+        <div>
+          <strong>159</strong>
+          <span>公办本科</span>
+        </div>
+        <div>
+          <strong>12</strong>
+          <span>优势方向</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band" id="provinces">
+      <div class="section-heading">
+        <p class="eyebrow">Regional Profile</p>
+        <h2>四省各有锋芒</h2>
+        <p>从能源转型、装备制造到海洋经济、农业科技，山河四省的高校生态正在连接更宽的产业与城市机会。</p>
+      </div>
+      <div class="province-grid" id="provinceGrid"></div>
+    </section>
+
+    <section class="section university-section" id="universities">
+      <div class="section-heading compact">
+        <p class="eyebrow">University Matrix</p>
+        <h2>高校矩阵</h2>
+        <p>按省份筛选四省公办本科高校，快速查看学校定位、层次标签与所在城市。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="按省份筛选高校">
+        <button class="filter-chip active" type="button" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-chip" type="button" data-filter="shanxi" role="tab" aria-selected="false">山西</button>
+        <button class="filter-chip" type="button" data-filter="hebei" role="tab" aria-selected="false">河北</button>
+        <button class="filter-chip" type="button" data-filter="shandong" role="tab" aria-selected="false">山东</button>
+        <button class="filter-chip" type="button" data-filter="henan" role="tab" aria-selected="false">河南</button>
+      </div>
+      <div class="university-grid" id="universityGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="section split-section" id="pathways">
+      <div class="path-copy">
+        <p class="eyebrow">Pathways</p>
+        <h2>把高校选择拆成三条线</h2>
+        <p>首页不仅展示学校，也给学生一个更清晰的判断方法：看学科、看城市、看未来行业。</p>
+      </div>
+      <div class="path-list">
+        <article>
+          <span>01</span>
+          <h3>学科优势</h3>
+          <p>聚焦工科、医学、农学、师范、财经、海洋等四省高频优势方向。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>城市机会</h3>
+          <p>结合太原、石家庄、济南、郑州、青岛等城市的就业与产业资源。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>报考策略</h3>
+          <p>用层次、专业、区域和发展路径共同筛选，而不是只看单一排名。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section news-section" id="news">
+      <div class="section-heading compact">
+        <p class="eyebrow">Updates</p>
+        <h2>升学资讯</h2>
+      </div>
+      <div class="news-grid">
+        <article>
+          <p>专题</p>
+          <h3>山河四省理工类高校怎么选</h3>
+          <a href="#universities">查看专题</a>
+        </article>
+        <article>
+          <p>指南</p>
+          <h3>从城市群看高校就业半径</h3>
+          <a href="#pathways">查看指南</a>
+        </article>
+        <article>
+          <p>数据</p>
+          <h3>优势专业与区域产业速览</h3>
+          <a href="#provinces">查看数据</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>山河四省高校</span>
+    <span>面向学生、家长与升学规划者的区域高校首页样板</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
